@@ -118,3 +118,9 @@ html:not(.ok) body{overflow:hidden}
 .qrow a.hot{background:var(--acc);color:#fff}
 .hero.soho{background:linear-gradient(180deg,rgba(20,6,12,.35),rgba(20,6,12,.8)),url(https://amp-acc-f3a9e2da18fe-xmas-world-social-f7043d43.cdn.ample.computer/spiceup/soho-neon.jpg) center/cover,#2a0716}
 .hero .small{font-size:.85rem;opacity:.8;margin:14px 0 0}
+
+.guide .lead{font-size:1.1rem;line-height:1.6;margin:8px 0 18px}
+.guide h2{margin:28px 0 10px}
+.ideas{padding-left:1.3em;margin:0 0 12px}.ideas li{margin:0 0 10px;line-height:1.55}
+.pick{background:#fdf0f5;border:1px solid #f3c6d8;border-radius:12px;padding:12px 14px;margin:16px 0}
+.pick a{font-weight:700;white-space:nowrap}
