@@ -110,3 +110,11 @@ html:not(.ok) body{overflow:hidden}
 .legal{margin-top:24px;border-top:1px solid #3a1d28;padding-top:16px;font-size:.8rem;color:#b9a1aa}
 @media(max-width:600px){.hero{padding:32px 18px}.shead h2{font-size:1.25rem}}
 @media(max-width:600px){.grid:has(>.tile){grid-template-columns:1fr 1fr;gap:10px}.tile{min-height:96px;padding:12px}.tile b{font-size:1rem}.tile span{font-size:.8rem}.book .cover{aspect-ratio:auto;min-height:150px;max-height:190px}}
+
+.qtabs{background:#fff;border-bottom:1px solid var(--line)}
+.qrow{display:flex;gap:8px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+.qrow::-webkit-scrollbar{display:none}
+.qrow a{flex:0 0 auto;text-decoration:none;font-weight:700;font-size:.9rem;color:var(--plum);background:#f6eef1;border-radius:20px;padding:7px 14px}
+.qrow a.hot{background:var(--acc);color:#fff}
+.hero.soho{background:linear-gradient(180deg,rgba(20,6,12,.35),rgba(20,6,12,.8)),url(https://amp-acc-f3a9e2da18fe-xmas-world-social-f7043d43.cdn.ample.computer/spiceup/soho-neon.jpg) center/cover,#2a0716}
+.hero .small{font-size:.85rem;opacity:.8;margin:14px 0 0}
